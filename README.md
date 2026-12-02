@@ -61,7 +61,7 @@ Below you can also find a list of extensions grouped by [maturity](#grouped-by-m
 | [Grid](https://github.com/stac-extensions/grid) | grid | Item | Pilot | 1.1.0 | 2022-12-02 | Describes gridded data products, especially the grid code. |
 | [Hyperspectral Imagery](https://github.com/stac-extensions/hsi) | hsi | Collection, Item | *WIP* | **Unreleased** | N/A | Extension for Hyperspectral Imagery, to preserve the wavelength information for Items. |
 | [Iceberg](https://github.com/portolan-sdi/stac-iceberg-extension)* | iceberg | Collection | *Unknown* | 1.1.0 | 2026-10-07 | STAC Extension for Apache Iceberg table access and versioning metadata |
-| [InSAR](https://github.com/stac-extensions/insar) | insar | Item | Proposal | 1.0.0 | 2024-03-11 | STAC extension for InSAR (Interferometric Synthetic Aperture Radar) |
+| [InSAR](https://github.com/stac-extensions/insar) | insar | Collection, Item | Proposal | 1.1.0 | 2026-12-02 | STAC extension for InSAR (Interferometric Synthetic Aperture Radar) |
 | [Instruments](https://github.com/stac-extensions/instruments) | instrument | Catalog, Collection, Item | Proposal | 0.2.0 | 2026-10-10 | Fields about instruments |
 | [Interactive Dashboards (eodash)](https://github.com/eodash/eodash-extension)* | eodash | Asset, Collection, Item, Link | Proposal | 0.2.0 | 2025-10-09 | eodash STAC Extension |
 | [Item Assets Definition](https://github.com/stac-extensions/item-assets) | - | Collection | Deprecated | 1.0.0 | 2021-03-08 | Provides a way to specify details about what assets may be found in Items belonging to a Collection. |
@@ -125,7 +125,7 @@ Below you can also find a list of extensions grouped by [maturity](#grouped-by-m
 | [xarray Assets](https://github.com/stac-extensions/xarray-assets) | xarray | Asset | Deprecated | 1.0.0 | 2021-06-30 | This extension helps users open STAC Assets with xarray. It gives a place for catalog maintainers to specify various required or recommended options. |
 | [Zarr Extension Specification](https://github.com/stac-extensions/zarr) | zarr | Asset | Proposal | 1.1.0 | 2025-09-04 | This extension helps users open Zarr assets. It includes core fields from Zarr attributes especially those required when opening Zarr stores. |
 
-* **Last updated:** Dec 01 2026, 14:46 UTC
+* **Last updated:** Dec 02 2026, 20:29 UTC
 * **Count:** 99
 
 ### Grouped by maturity
