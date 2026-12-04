@@ -54,7 +54,7 @@ Below you can also find a list of extensions grouped by [maturity](#grouped-by-m
 | [Electro-Optical](https://github.com/stac-extensions/eo) | eo | Collection, Item | Stable | 2.0.0 | 2024-09-09 | Covers electro-optical data that represents a snapshot of the Earth. It could consist of cloud cover and multiple spectral bands, for example visible bands, infrared bands, red edge bands and panchromatic bands. |
 | [Embeddings](https://github.com/stac-extensions/embeddings) | emb | Collection, Item | Proposal | 1.0.0 | 2026-10-28 | Defines a STAC extension for describing collections of geospatial vector embeddings. |
 | [Energy](https://github.com/Energybench-Association/stac-extension-energy)* | energy | Collection, Item | Proposal | 0.1.0 | 2026-10-26 | A STAC Extension to describe energy generation and storage entities and their data (e.g. time series) |
-| [Example Links](https://github.com/stac-extensions/example-links) | example | Catalog, Collection, Item | Proposal | 0.0.1 | 2023-08-14 | Allows to provide links to examples, e.g. code snippets. |
+| [Example Links](https://github.com/stac-extensions/example-links) | example | Catalog, Collection, Item | Deprecated | 0.0.1 | 2023-08-14 | Allows to provide links to examples, e.g. code snippets. |
 | [File Info](https://github.com/stac-extensions/file) | file | Catalog, Collection, Item | Stable | 2.1.0 | 2021-12-11 | Specifies file-related details such as size, data type and checksum for assets and links in STAC. |
 | [Film](https://github.com/linz/stac/tree/master/extensions/film)* | film | Collection, Item | *WIP* | *Unknown* | *Unknown* | Film related metadata, such as roll, negative sequence and other physical attributes. Especially useful for digitised historic aerial imagery surveys. |
 | [Forecast](https://github.com/stac-extensions/forecast) | forecast | Collection, Item | Proposal | 0.2.0 | 2025-01-09 | Common fields for (meteorological/weather) forecast data. |
@@ -125,7 +125,7 @@ Below you can also find a list of extensions grouped by [maturity](#grouped-by-m
 | [xarray Assets](https://github.com/stac-extensions/xarray-assets) | xarray | Asset | Deprecated | 1.0.0 | 2021-06-30 | This extension helps users open STAC Assets with xarray. It gives a place for catalog maintainers to specify various required or recommended options. |
 | [Zarr Extension Specification](https://github.com/stac-extensions/zarr) | zarr | Asset | Proposal | 1.1.0 | 2025-09-04 | This extension helps users open Zarr assets. It includes core fields from Zarr attributes especially those required when opening Zarr stores. |
 
-* **Last updated:** Dec 02 2026, 20:29 UTC
+* **Last updated:** Dec 04 2026, 00:04 UTC
 * **Count:** 99
 
 ### Grouped by maturity
@@ -238,8 +238,6 @@ Below you can also find a list of extensions grouped by [maturity](#grouped-by-m
 
 * [Energy](https://github.com/Energybench-Association/stac-extension-energy)*
 
-* [Example Links](https://github.com/stac-extensions/example-links)
-
 * [Forecast](https://github.com/stac-extensions/forecast)
 
 * [InSAR](https://github.com/stac-extensions/insar)
@@ -327,6 +325,8 @@ Below you can also find a list of extensions grouped by [maturity](#grouped-by-m
 * [Composite](https://github.com/stac-extensions/composite)
 
 * [Deep Learning Model Extension](https://github.com/crim-ca/dlm-extension)*
+
+* [Example Links](https://github.com/stac-extensions/example-links)
 
 * [Item Assets Definition](https://github.com/stac-extensions/item-assets)
 
