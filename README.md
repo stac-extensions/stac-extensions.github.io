@@ -111,7 +111,7 @@ Below you can also find a list of extensions grouped by [maturity](#grouped-by-m
 | [Tiled Assets](https://github.com/stac-extensions/tiled-assets) | tiles | Catalog, Collection, Item | Proposal | 1.0.0 | 2024-08-23 | Allows to specify numerous assets using asset templates via tile matrices and dimensions. |
 | [Time Series](https://github.com/stac-extensions/timeseries) | ts | Collection, Item | Deprecated | **Unreleased** | N/A | Time Series STAC Extension Specification  |
 | [Timestamps](https://github.com/stac-extensions/timestamps) | - | Catalog, Collection, Item | Pilot | 1.1.0 | 2023-01-05 | Allows to specify numerous additional timestamps for assets and metadata. |
-| [Topographic 4D](https://github.com/tum-rsa/topo4d)* | topo4d | Collection, Item | Proposal | 0.2.0 | 2025-12-09 | The STAC extension for 4D point clouds metadata curation |
+| [Topographic 4D](https://github.com/tum-rsa/topo4d)* | topo4d | Collection, Item | Proposal | 0.3.0 | 2026-12-16 | The STAC extension for 4D point clouds metadata curation |
 | [TrainingDML-AI](https://github.com/openrsgis/trainingdml-ai-extension)* | tdml | Collection, Item | Proposal | 1.0.0 | 2023-05-24 | Detailed metadata for formalizing the information model of geospatial EO machine learning training data.  |
 | [U.S. Fish & Wildlife Service (FWS) National Wetlands Inventory (NWI)](https://github.com/stac-extensions/usfws-nwi) | fws_nwi | Collection, Item | Proposal | 1.0.0 | 2022-10-24 | Describes the U.S. Fish & Wildlife Service (FWS) National Wetlands Inventory (NWI) products |
 | [VCS](https://github.com/stac-extensions/vcs) | vcs | Catalog, Collection, Item, Link | Proposal | 0.1.0 | 2026-09-08 | Metadata about version control systems |
@@ -125,7 +125,7 @@ Below you can also find a list of extensions grouped by [maturity](#grouped-by-m
 | [xarray Assets](https://github.com/stac-extensions/xarray-assets) | xarray | Asset | Deprecated | 1.0.0 | 2021-06-30 | This extension helps users open STAC Assets with xarray. It gives a place for catalog maintainers to specify various required or recommended options. |
 | [Zarr Extension Specification](https://github.com/stac-extensions/zarr) | zarr | Asset | Proposal | 1.1.0 | 2025-09-04 | This extension helps users open Zarr assets. It includes core fields from Zarr attributes especially those required when opening Zarr stores. |
 
-* **Last updated:** Dec 15 2026, 18:42 UTC
+* **Last updated:** Dec 16 2026, 11:14 UTC
 * **Count:** 99
 
 ### Grouped by maturity
